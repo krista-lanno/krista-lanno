@@ -1,179 +1,70 @@
- 
-<!--
-  KRISTA LANNO — GITHUB PROFILE README
-  Theme: COMIC BOOK / POP ART
-  Palette:
-  Lavender #F7D9FC | Gold #FAB940 | Rose #C2286B
-  Bordeaux #5B1C2E | Amethyst #25104D
--->
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Trebuchet+MS&weight=900&size=38&duration=2800&pause=900&color=C2286B&center=true&vCenter=true&width=750&height=75&lines=HEY%2C+I'M+KRISTA+LANNO!;BACKEND+IN+PROGRESS...;BUILDING+THINGS+THAT+MATTER!" alt="Animated introduction"/>
+<img src="./assets/banner.svg" width="100%" alt="Krista Lanno. Backend in progress, building things that matter."/>
 
-### ⚡ SOFTWARE DEVELOPER IN THE MAKING ⚡
-
-**Computer Science Student @ TalTech · Estonia 🇪🇪**
+<br/><br/>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-25104D?style=for-the-badge&logo=linkedin&logoColor=F7D9FC)](https://www.linkedin.com/in/krista-lanno-21746a334)
-[![GitHub](https://img.shields.io/badge/GITHUB-C2286B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krlann)
-[![Email](https://img.shields.io/badge/LET'S_TALK-FAB940?style=for-the-badge&logo=gmail&logoColor=25104D)](mailto:lanno.kr@gmail.com)
+[![Email](https://img.shields.io/badge/SAY_HI-C2286B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lanno.kr@gmail.com)
 
 </div>
 
----
+```text
+      .-~~~-.            .-~~~~-.          *            .-~~-.
+  .-~~       ~~-.     .-~        ~-.              .  .-~      ~-.
+ (    .   :   .  )   (   :   =   +  )      +        (   .  :  .  )
+  `~~~~~~~~~~~~~'     `~~~~~~~~~~~~'                 `~~~~~~~~~~'
 
-<div align="center">
+krista@taltech:~$ whoami
+> computer science student at taltech, estonia.
+> developer at net group, where i started as an intern.
+> i lean towards backend and love figuring out how systems work.
 
-# 💥 CHAPTER 01: THE ORIGIN STORY
+krista@taltech:~$ ls ./work
+backend/    web-apps/    hackathons/    project-management/
 
-</div>
+krista@taltech:~$ cat mission.txt
+becoming a damn good software engineer.
+```
+
+<img src="./assets/building.svg" width="100%" alt="Things I'm building"/>
 
 <table>
 <tr>
-<td width="65%" valign="top">
-
-### 🦸‍♀️ WHO'S THAT DEVELOPER?
-
-Hey! I'm Krista, a Computer Science student at **TalTech** with a growing obsession for building software.
-
-I lean towards **backend development**, love figuring out how systems work, and enjoy turning complicated problems into practical solutions.
-
-I'm interested in more than just writing code. I care about how products work, how people interact with them, and how technology can solve actual problems.
-
-**Current mission:** Becoming a damn good software engineer.
-
+<td width="33%" valign="top">
+<img src="./assets/finance.svg" width="100%" alt="Finance learning platform"/>
+<h3>finance learning platform</h3>
+<p>a duolingo-inspired way to make investing and financial literacy easier to understand.</p>
 </td>
-<td width="35%" align="center" valign="middle">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="190" alt="Developer coding animation"/>
-
-**POW!**
-
-`while (curious) { learn(); build(); }`
-
+<td width="33%" valign="top">
+<img src="./assets/process.svg" width="100%" alt="Process automation"/>
+<h3>process automation</h3>
+<p>a web app exploring how to automate wage garnishment processes for a bailiff's office.</p>
+</td>
+<td width="33%" valign="top">
+<img src="./assets/hack.svg" width="100%" alt="Hackathon projects"/>
+<h3>hackathon projects</h3>
+<p>trying out ideas, prototyping fast and building solutions with teams.</p>
 </td>
 </tr>
 </table>
 
-> 💬 "I don't need to know everything. I need to know how to figure things out."
+<img src="./assets/twists.svg" width="100%" alt="Plot twists"/>
 
----
+- 🥇 **Wise Scholarship for Women in IT (2025)**, for an interest in inclusive, customer-centric technology
+- ⚡ **WiseStart Hackathon runner-up** (Platform Track): 14 hours with team win+x, making partner onboarding more transparent through early access to test environments
+- 🎤 **ITÜK**: project manager of the TalTech IT Internship Fair 2026, bringing students and companies together
 
-<div align="center">
-
-# 🎮 CHAPTER 02: MY SUPERPOWERS
-
-*Every superhero has a toolkit.*
-
-</div>
-
-### ⚙️ Backend — THE ENGINE ROOM
-
-![Java](https://img.shields.io/badge/Java-5B1C2E?style=for-the-badge&logo=openjdk&logoColor=FAB940)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-25104D?style=for-the-badge&logo=springboot&logoColor=F7D9FC)
-
-### 🎨 Frontend — THE VISUAL DEPARTMENT
-
-![HTML5](https://img.shields.io/badge/HTML5-C2286B?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-5B1C2E?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-FAB940?style=for-the-badge&logo=javascript&logoColor=25104D)
-![TypeScript](https://img.shields.io/badge/TypeScript-25104D?style=for-the-badge&logo=typescript&logoColor=F7D9FC)
-![React](https://img.shields.io/badge/React-C2286B?style=for-the-badge&logo=react&logoColor=white)
-
-### 🚀 Deployment & Tools — THE GADGETS
-
-![Supabase](https://img.shields.io/badge/Supabase-5B1C2E?style=for-the-badge&logo=supabase&logoColor=FAB940)
-![Vercel](https://img.shields.io/badge/Vercel-25104D?style=for-the-badge&logo=vercel&logoColor=F7D9FC)
-![Git](https://img.shields.io/badge/Git-C2286B?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-25104D?style=for-the-badge&logo=docker&logoColor=F7D9FC)
-
----
+<img src="./assets/toolbox.svg" width="100%" alt="My toolbox"/>
 
 <div align="center">
 
-# 🏆 CHAPTER 03: PLOT TWISTS & ACHIEVEMENTS
+<img src="https://skillicons.dev/icons?i=java,spring,html,css,js,ts,react,supabase,vercel,git,docker" alt="Java, Spring Boot, HTML5, CSS3, JavaScript, TypeScript, React, Supabase, Vercel, Git, Docker"/>
 
-</div>
+<br/><br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+*"i don't need to know everything. i need to know how to figure things out."*
 
-### 🥇 WISE SCHOLARSHIP
-
-Recipient of the **Wise Scholarship for Women in IT (2025)**.
-
-Recognized for an interest in inclusive, customer-centric technology and building meaningful solutions.
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ WISESTART HACKATHON
-
-**Runner-up · Platform Track**
-
-14-hour hackathon with team win+x.
-
-Worked on making partner onboarding more transparent through early access to test environments.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💻 NET GROUP
-
-Software development internship experience at Net Group.
-
-Getting hands-on experience with real software development workflows.
-
-</td>
-<td width="50%" valign="top">
-
-### 🎤 ITÜK
-
-Project Manager of the **TalTech IT Internship Fair 2026**.
-
-Bringing students and companies together through events and collaboration.
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# 🧪 CHAPTER 04: CURRENT EXPERIMENTS
-
-</div>
-
-### 🔬 Things I'm building and exploring
-
-| Project | The mission |
-|:---|:---|
-| 💰 Finance Learning Platform | A Duolingo-inspired platform that makes investing and financial literacy easier to understand. |
-| ⚖️ Process Automation | A web application exploring automation of wage garnishment processes for a bailiff's office. |
-| 🛠️ Hackathon Projects | Experimenting with ideas, rapid prototyping and building solutions with teams. |
-
-*Some projects are works in progress. More plot twists coming.*
-
----
-
-<div align="center">
-
-
-# 🌟 TO BE CONTINUED...
-
-### THE NEXT CHAPTER IS STILL BEING WRITTEN.
-
-**Have an interesting project, opportunity or idea?**
-
-Let's build something together.
-
-[![Connect with me](https://img.shields.io/badge/LET'S_CONNECT-C2286B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krista-lanno-21746a334)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7D9FC,50:C2286B,100:25104D&height=110&section=footer" width="100%" alt="Decorative gradient footer"/>
+**to be continued...** have an interesting project, opportunity or idea? let's build something together ✦
 
 </div>
