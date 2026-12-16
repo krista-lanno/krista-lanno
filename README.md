@@ -1,5 +1,6 @@
 <div align="center">
 
+
 <img src="./assets/banner.svg" width="100%" alt="Krista Lanno. Backend in progress, building things that matter."/>
 
 <br/><br/>
