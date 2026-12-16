@@ -16,15 +16,15 @@
  (    .   :   .  )   (   :   =   +  )      +        (   .  :  .  )
   `~~~~~~~~~~~~~'     `~~~~~~~~~~~~'                 `~~~~~~~~~~'
 
-krista@taltech:~$ whoami
-> computer science student at taltech, estonia.
-> developer at net group, where i started as an intern.
+krista@lanno:~$ whoami
+> junior software engineer, estonia.
 > i lean towards backend and love figuring out how systems work.
+> open to swe & product manager roles
 
-krista@taltech:~$ ls ./work
+krista@lanno:~$ ls ./work
 backend/    web-apps/    hackathons/    project-management/
 
-krista@taltech:~$ cat mission.txt
+krista@lanno:~$ cat mission.txt
 becoming a damn good software engineer.
 ```
 
